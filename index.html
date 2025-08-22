@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>My Personal Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>My Personal Portfolio</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#todo">To-Do</a>
+      <a href="#notes">Notes</a>
+      <a href="#products">Products</a>
+    </nav>
+  </header>
+
+
+  <section id="about" class="container card">
+    <h2>About Me</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam</p>
+  </section>
+
+
+  <section id="todo" class="container card">
+    <h2>To-Do List</h2>
+    <div class="row">
+      <input id="todo-input" type="text" placeholder="Add a new task..." />
+      <button id="todo-add">Add</button>
+    </div>
+    <div class="row">
+      <select id="todo-filter">
+        <option value="all">All</option>
+        <option value="active">Active</option>
+        <option value="done">Completed</option>
+      </select>
+      <button id="todo-clear">Clear Completed</button>
+    </div>
+    <ul id="todo-list" class="list"></ul>
+  </section>
+
+  <section id="notes" class="container card">
+    <h2>Notes</h2>
+    <div class="row">
+      <textarea id="note-input" rows="3" placeholder="Write a note..."></textarea>
+    </div>
+    <div class="row">
+      <button id="note-save">Save Note</button>
+      <input id="note-search" type="text" placeholder="Search notes..." />
+    </div>
+    <ul id="note-list" class="list"></ul>
+  </section>
+
+
+  <section id="products" class="container card">
+    <h2>Products (Filter & Sort)</h2>
+
+    <div class="filters">
+      <label>
+        Category
+        <select id="categoryFilter">
+          <option value="all">All</option>
+          <option value="electronics">Electronics</option>
+          <option value="clothes">Clothes</option>
+          <option value="books">Books</option>
+        </select>
+      </label>
+
+      <label>
+        Max Price
+        <input id="priceMax" type="range" min="10" max="1000" value="1000" />
+        <span id="priceMaxLabel">₹1000</span>
+      </label>
+
+      <label>
+        Sort By
+        <select id="sortOption">
+          <option value="price-asc">Price: Low → High</option>
+          <option value="price-desc">Price: High → Low</option>
+          <option value="rating-desc">Rating: High → Low</option>
+          <option value="name-asc">Name: A → Z</option>
+        </select>
+      </label>
+
+      <input id="productSearch" type="text" placeholder="Search products..." />
+    </div>
+
+    <div id="product-list" class="grid"></div>
+  </section>
+
+  <footer class="container">
+    <small>© <span id="year"></span> Your Name</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
